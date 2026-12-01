@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# User uploads
+uploads/*
+!uploads/.gitkeep
+
+# Generated files
+generated/*
+!generated/.gitkeep
+
+# Satellite / geospatial data (ignore root/temp TIFs, but preserve demo_data)
+*.jp2
+*.hdf
+*.h5
+!demo_data/**/*.tif
+!demo_data/**/*.tiff
+!demo_data/*.tif
+!demo_data/*.tiff
+
+# Model weights (ignore large downloads, but keep local lightweight RS adapter)
+!models/checkpoints/**/*.pt
+!models/checkpoints/**/*.json
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Secrets & Certificates
+.env
+.env.*
+*.pem
+*.key
+*.cert
+.cloudflared/
+
+# VS Code / OS / Testing
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.pytest_cache/
+.coverage
+
+# Logs & Temporary Testing
+logs/
+*.log
+data/scratch_test/
